@@ -1,20 +1,50 @@
 # Chalk & Fork
 
-Diário de treino e alimentação, publicado como site estático e instalável como **PWA (Progressive Web App)**.
+**Seu diário pessoal de treino, alimentação e evolução física.**
 
-## Acessar o site
+O Chalk & Fork é um aplicativo desenvolvido para ajudar a organizar e acompanhar sua rotina de exercícios físicos e alimentação em um só lugar. A ideia é facilitar o controle dos hábitos diários, permitindo visualizar seu progresso e manter uma rotina mais organizada em busca dos seus objetivos.
 
-Depois de ativar o GitHub Pages, abra o endereço publicado pelo repositório. Normalmente, ele terá este formato:
+## Sobre o aplicativo
 
-`https://SEU-USUARIO.github.io/chalk-and-fork/`
+O Chalk & Fork foi pensado para funcionar como um diário pessoal de acompanhamento físico, reunindo informações importantes sobre treinamento, alimentação e evolução.
 
-Troque `SEU-USUARIO` pelo seu nome de usuário do GitHub.
+Com uma interface simples e intuitiva, o aplicativo permite registrar informações do dia a dia e consultar seu histórico sempre que necessário.
 
-## Instalar como aplicativo
+### Funcionalidades
 
-O Chalk & Fork pode ser instalado pelo navegador compatível. É necessário abrir o site publicado pelo endereço HTTPS (não pelo arquivo `index.html` salvo no computador).
+- **Controle de treinos:** registro e acompanhamento das atividades físicas realizadas.
+- **Controle alimentar:** organização e registro das refeições e alimentação diária.
+- **Acompanhamento pessoal:** espaço para informações e dados do perfil.
+- **Histórico:** consulta dos registros realizados para acompanhar a rotina e a consistência.
+- **Acesso rápido:** possibilidade de instalar o aplicativo no celular ou computador, sem precisar acessar o site pelo navegador toda vez.
 
-### Android (Chrome)
+## Como funciona?
+
+O usuário acessa o Chalk & Fork, registra suas informações de treino e alimentação e pode consultar os dados posteriormente.
+
+O aplicativo utiliza o armazenamento local do navegador (`localStorage`) para guardar os registros. Isso permite que as informações continuem disponíveis no mesmo dispositivo e navegador, mesmo depois de fechar e abrir o aplicativo novamente.
+
+**Importante:** atualmente, os dados ficam armazenados localmente em cada dispositivo. Isso significa que as informações cadastradas no computador não aparecem automaticamente no celular. A sincronização entre dispositivos poderá ser implementada futuramente por meio de um banco de dados e sistema de autenticação.
+
+## Aplicativo instalável (PWA)
+
+O Chalk & Fork utiliza a tecnologia **Progressive Web App (PWA)**, que permite instalar o site como um aplicativo em dispositivos compatíveis.
+
+Isso significa que você pode adicionar o Chalk & Fork à tela inicial do celular ou instalá-lo no computador, utilizando uma janela própria, com ícone e nome do aplicativo.
+
+Entre os benefícios estão:
+
+- Instalação sem precisar baixar pela Play Store ou App Store.
+- Ícone próprio na tela inicial.
+- Abertura em tela independente do navegador.
+- Cache de arquivos para permitir recursos básicos offline após o primeiro acesso.
+- Acesso rápido às funcionalidades do aplicativo.
+
+## Como instalar como aplicativo
+
+O Chalk & Fork pode ser instalado pelo navegador compatível. É necessário abrir o site publicado pelo endereço HTTPS, e não pelo arquivo `index.html` salvo no computador.
+
+### Android (Google Chrome)
 
 1. Abra o Google Chrome no celular.
 2. Acesse o endereço do Chalk & Fork publicado no GitHub Pages.
@@ -44,6 +74,7 @@ No iPhone, faça esse processo pelo Safari. A opção pode não aparecer da mesm
 4. O Chalk & Fork será aberto em uma janela própria e poderá ser iniciado pelo menu Iniciar, pela pesquisa de aplicativos ou pelo lançador do navegador.
 
 Se o ícone de instalação não aparecer:
+
 - No Chrome, abra o menu de três pontos (⋮) e procure **Transmitir, salvar e compartilhar → Instalar página como app** ou uma opção semelhante.
 - No Edge, abra o menu de três pontos (⋯) e procure **Aplicativos → Instalar este site como aplicativo**.
 
@@ -84,4 +115,6 @@ Depois de qualquer atualização, pode levar alguns instantes para o GitHub Page
 
 ## Observação sobre os dados
 
-Os dados gravados pelo site usando `localStorage` ficam armazenados no navegador e no aparelho em que foram cadastrados. Instalar o PWA em outro dispositivo não sincroniza automaticamente os dados entre eles. Para sincronização entre celular e computador, será necessário integrar uma solução de autenticação e banco de dados.
+Os dados gravados pelo site usando `localStorage` ficam armazenados no navegador e no aparelho em que foram cadastrados. Instalar o PWA em outro dispositivo não sincroniza automaticamente os dados entre eles.
+
+Para sincronização entre celular e computador, será necessário integrar uma solução de autenticação e banco de dados.
