@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Chalk &amp; Fork</title>
+    <meta
+      name="description"
+      content="Diário de treino e dieta: exercícios, cargas, refeições, calorias e macros."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Bricolage+Grotesque:wght@800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="entrar">
+        <h1 class="marca">Chalk <span>&amp; Fork</span></h1>
+        <h2 id="lt">Login</h2>
+        <form id="fp">
+          <label class="full"
+            >Usuário<input
+              id="pessoa"
+              required
+              maxlength="40"
+              autocomplete="username"
+          /></label>
+          <label class="full"
+            >Senha<input
+              id="senha"
+              type="password"
+              required
+              minlength="4"
+              autocomplete="current-password"
+          /></label>
+          <button
+            class="full"
+            id="ok"
+            disabled
+            style="background: var(--blue); color: var(--on)"
+          >
+            Entrar
+          </button>
+          <button type="button" class="full link" id="esqueci" hidden>
+            Esqueci a senha
+          </button>
+        </form>
+      </section>
+      <section id="menu" class="menu" hidden>
+        <h1 id="ola"></h1>
+        <button id="vt">Diário de treino</button>
+        <button id="vd">Minha dieta</button>
+        <button
+          id="sair"
+          class="link"
+          style="font: inherit; border: 0; text-align: center; padding: 0.6rem"
+        >
+          Sair
+        </button>
+      </section>
+      <section id="diario" hidden>
+        <button id="voltar">Voltar ao menu</button>
+        <h1 id="cab"></h1>
+        <div class="nav">
+          <button id="ant">Semana anterior</button
+          ><button id="prox">Próxima</button>
+        </div>
+        <div id="dias"></div>
+        <h2 id="titulo"></h2>
+        <div id="treino">
+          <ul id="lista"></ul>
+          <h2 id="formt">Anotar exercício</h2>
+          <form id="f">
+            <div class="full" id="salvos"></div>
+            <label class="full"
+              >Exercício<input
+                id="nome"
+                list="nomes"
+                required
+                maxlength="60"
+                placeholder="Ex.: Supino reto"
+            /></label>
+            <datalist id="nomes"></datalist>
+            <p class="full" id="ultima"></p>
+            <div class="full" id="series"></div>
+            <button type="button" class="full" id="mais">
+              + Adicionar série
+            </button>
+            <button class="full" id="salvar" disabled>Salvar exercício</button>
+          </form>
+        </div>
+        <div id="dieta">
+          <p id="total"></p>
+          <ul id="refeicoes"></ul>
+          <h2 id="dt">Anotar refeição</h2>
+          <form id="fd">
+            <label class="full"
+              >Refeição<select id="ref">
+                <option>Café da manhã</option>
+                <option>Lanche da manhã</option>
+                <option>Almoço</option>
+                <option>Lanche da tarde</option>
+                <option>Jantar</option>
+                <option>Ceia</option>
+              </select></label
+            >
+            <div class="full" id="itens"></div>
+            <datalist id="alimentos"></datalist>
+            <button type="button" class="full" id="maisA">
+              + Adicionar alimento
+            </button>
+            <p class="full" id="previa"></p>
+            <p class="full">
+              Valores aproximados. Em produtos embalados, use os do rótulo.
+            </p>
+            <button
+              class="full"
+              id="sd"
+              disabled
+              style="background: var(--blue); color: var(--on)"
+            >
+              Salvar refeição
+            </button>
+          </form>
+        </div>
+      </section>
+      <p id="aviso" role="status">Carregando seus treinos…</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
