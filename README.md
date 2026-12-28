@@ -50,3 +50,8 @@ chalk-and-fork/
 ## Créditos
 
 Criado com a ajuda do Claude, da Anthropic.
+
+
+## Instalação como aplicativo (PWA)
+
+O projeto inclui `manifest.json`, `service-worker.js` e ícones para instalação em dispositivos compatíveis. Publique a pasta na raiz do GitHub Pages e abra o endereço HTTPS no Chrome do Android. No menu do Chrome, escolha **Instalar app** ou **Adicionar à tela inicial**.
